@@ -36,10 +36,10 @@ Brim setzt eine lebendige Notch an den oberen Bildschirmrand – so, wie sich di
 
 ## Funktionen
 
-### 🎵 Musik
-Cover, Titel, Fortschritt und Steuerung für alles, was die Windows-Mediensteuerung nutzt – Spotify, Browser, Medienwiedergabe, Spiele. Der Lichtschein der Notch übernimmt die Farbe des Covers. Spulen durch Ziehen, Audioausgabe wechseln und die Lautstärke jeder App direkt in der Notch einstellen.
+### Musik
+Cover, Titel, Fortschritt und Steuerung für alles, was die Windows-Mediensteuerung nutzt – Spotify, Browser, Medienwiedergabe, Spiele. Spulen durch Ziehen, Audioausgabe wechseln und die Lautstärke jeder App direkt in der Notch einstellen.
 
-### ✨ Ein Körper, viele Formen
+### Ein Körper, viele Formen
 Jeder Zustand – Uhr, Musik, Lautstärke, Timer, Hinweise – ist dieselbe Form, die sich mit echter Federphysik verwandelt (Response und Dämpfung wie in SwiftUI), gezeichnet vom Compositor mit der Bildwiederholrate deines Monitors: 60, 144 oder 240 Hz. Mit der Maus darauf schwillt sie an, bleibst du, öffnet sie sich aus dieser Bewegung heraus. Die Uhr gleitet in die Kopfzeile, statt zu springen.
 
 <p align="center">
@@ -47,41 +47,41 @@ Jeder Zustand – Uhr, Musik, Lautstärke, Timer, Hinweise – ist dieselbe Form
   <sub>Leerlauf · Musik · zwei Aktivitäten – die zweite löst sich als Perle ab.</sub>
 </p>
 
-### 📁 Ablage
+### Ablage
 Dateien oder Ordner auf die Notch ziehen – sie bleiben, bis du sie entfernst, auch nach einem Neustart. Herausziehen in den Explorer, in Mails, Discord oder einen Browser-Upload. Dateien aus flüchtigen Orten (Downloads, Anhänge) werden kopiert, damit sie nicht verschwinden; fehlende werden markiert statt versteckt.
 
 <p align="center">
   <img src="docs/assets/shelf.png" alt="Tab Ablage mit fünf Dateien und Ordnern sowie den Knöpfen Empfangen, Teilen und Leeren" width="760">
 </p>
 
-### 📡 Teilen – in der Nähe und überall
+### Teilen – in der Nähe und überall
 - **In der Nähe:** Andere Brims im Netzwerk erscheinen von selbst (DNS-SD). Dateien gehen direkt, verschlüsselt mit gegenseitigem TLS und geprüften Zertifikats-Fingerabdrücken. Nichts kommt ohne deine Zustimmung an.
 - **Überall, per Code:** An jeden mit einem kurzen Code wie `7-guitarist-revenge`. Brim spricht das offene Protokoll von [Magic Wormhole](https://magic-wormhole.readthedocs.io) – die Gegenseite kann Brim sein oder `wormhole receive`, Warp, Winden und Co. Ende-zu-Ende-verschlüsselt (SPAKE2), funktioniert hinter NAT über ein Relay und durch HTTP- oder SOCKS5-Proxys.
 - **Windows-Teilen** für Mail, Teams und andere Apps bleibt einen Klick entfernt.
 
-### 📊 System auf einen Blick
+### System auf einen Blick
 Der Tab „System“ zeigt CPU, RAM, GPU und Netzwerk mit Verlauf der letzten Minute und die drei Prozesse mit der meisten Last – aus denselben Leistungsindikatoren wie der Task-Manager, die Werte stimmen also überein. Gemessen wird nur, solange der Tab offen ist. Auf Laptops zeigt Brim Akkustand und Restzeit, ein HUD beim Einstecken und warnt einmal, wenn der Akku zur Neige geht. Helligkeit bekommt ein eigenes HUD, und ein grüner oder oranger Punkt zeigt, wenn eine App Kamera oder Mikrofon benutzt.
 
-### 🫥 Macht Platz
+### Macht Platz
 Liegt ein Fenster unter der Notch – maximiert, im Vollbild oder einfach hochgeschoben –, schmilzt Brim in die Kante. Auch beim Ziehen eines Fensters zur Snap-Leiste zieht sie sich zurück. Teilst du deinen Bildschirm in Teams, Zoom, Meet oder Webex, bleibt sie aus dem Bild. Regeln pro App (OBS immer zeigen, Premiere immer ausblenden), „nur Desktop“, Ausblenden bei Leerlauf und eine Verzögerung stellst du in den Einstellungen ein. Maus an die Oberkante oder Win+Alt+N, und sie kommt wieder herunter.
 
-### 🔄 Updates, die du nicht merkst
+### Updates, die du nicht merkst
 Brim sieht alle 15 Minuten in den GitHub-Releases nach und lädt nur, was sich geändert hat. Sobald ein Update bereitliegt, sagen dir die Notch und eine Windows-Benachrichtigung Bescheid, und ein Klick installiert es. Sonst startet Brim von selbst neu, wenn du ein paar Minuten nicht am Rechner bist. Danach erzählt die Notch, was neu ist.
 
 <p align="center">
   <img src="docs/assets/update.png" alt="Changelog in der Notch nach einem Update, mit dem Knopf Verstanden" width="760">
 </p>
 
-### 🎮 Spiele
+### Spiele
 Brim misst die Bildrate wie PresentMon über die DXGI- und Direct3D-9-Ereignisse von Windows, und zwar für das Spiel im Vordergrund: FPS, 1 % Low, Frametime-Verlauf und auf Wunsch den Ping zu deinem Spielserver. Im Spiel macht die Notch Platz. Nach Wahl bleibt eine kleine, halbtransparente Pille mit „FPS · ms“ stehen, oder Win+Alt+F zeigt sie für fünf Sekunden. Einschalten unter Einstellungen → Spiele. Beim ersten Mal fragt Brim einmal nach Adminrechten, um dich in die Gruppe „Leistungsprotokollbenutzer“ aufzunehmen. Danach misst Brim ohne Adminrechte.
 
-### 🗓️ Timer, Kalender, Benachrichtigungen
+### Timer, Kalender, Benachrichtigungen
 Timer und Stoppuhr sind im Tab „Jetzt“ einen Klick entfernt, auch neben dem Player. Sie laufen kompakt mit Ring, und ist die Zeit um, klappt die Notch auf. Nach einmaliger Einrichtung steht der nächste Termin aus dem Windows-Kalender unter der Uhr und erscheint 15 Minuten vorher mit Countdown und „Beitreten“. Neue Windows-Benachrichtigungen zeigt die Notch kurz als Vorschau.
 
-### 🧩 Plugins
+### Plugins
 Eigene Inhalte für die Notch: kompakter Status, HUD oder Karten im Tab „Plugins“. Plugins laufen als eigene Programme in beliebiger Sprache und beschreiben ihre Oberfläche als Daten. So können sie die Notch weder verunstalten noch einfrieren. Ein abgestürztes Plugin startet neu und schaltet sich nach dem dritten Absturz ab. Neue Plugins sind zunächst aus, und der Tab „Plugins“ zeigt, was jedes darf. Siehe [`docs/plugins.md`](docs/plugins.md) und die [Beispiele](samples).
 
-### ♿ Für alle gebaut
+### Für alle gebaut
 Namen für die Windows-Bedienungshilfen überall, Ansagen der Sprachausgabe für HUDs, Tastatur mit <kbd>Win</kbd>+<kbd>Alt</kbd>+<kbd>N</kbd> und sanftes Überblenden statt Bewegung, wenn die Animationseffekte von Windows aus sind.
 
 ## Installieren

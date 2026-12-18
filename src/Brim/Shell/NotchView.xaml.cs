@@ -175,7 +175,9 @@ public sealed partial class NotchView : UserControl
         }
         CanvasRoot.Opacity = p.Mode == NotchMode.Mini ? 0.75 : 1;
         var accent = p.Primary?.Activity.Accent;
-        _surface.SetAccent(accent, p.Mode is NotchMode.Compact or NotchMode.Expanded);
+        // Der Schimmer zeigt nur einen Pegel (z. B. die Stimme im Gespräch); ohne Pegel bleibt die Unterkante ruhig.
+        var level = p.Primary?.Activity.Glow is not null && !reducedMotion;
+        _surface.SetAccent(accent, level && (p.Mode is NotchMode.Compact or NotchMode.Expanded));
         _surface.SetGlow(accent is null ? null : p.Primary?.Activity.Glow, reducedMotion);
 
         // 2. Inhalte der Ebenen

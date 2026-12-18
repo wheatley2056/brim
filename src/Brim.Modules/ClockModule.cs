@@ -137,7 +137,7 @@ public sealed class ClockModule : IBrimModule
             // Die Uhrzeit selbst wandert beim Aufklappen in die Kopfzeile. Hier steht „Heute“: Wochentag, Datum,
             // Woche und nächster Termin, unten der Schnellzugriff (Entwurf „Jetzt neu“).
             Expanded = new StackWidget(
-                new TextWidget(weekday.ToUpper(culture)) { Style = TextStyle.Caption, FontSize = 11, Color = BrimColors.DefaultAccent },
+                new TextWidget(weekday) { Style = TextStyle.Secondary },
                 new TextWidget(date) { Style = TextStyle.Display, FontSize = 30, AccessibleName = $"{weekday}, {date}" },
                 new TextWidget(agenda is null ? $"Kalenderwoche {week}" : $"KW {week} · {agenda}") { Style = TextStyle.Secondary, FontSize = 12 },
                 new SpacerWidget { Grow = 1 },

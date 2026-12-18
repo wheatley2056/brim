@@ -45,11 +45,11 @@ public sealed record Activity
     /// <summary>Inhalt, wenn die Aktivität als Perle neben der Notch erscheint (zweite Aktivität).</summary>
     public Widget? Bead { get; init; }
 
-    /// <summary>Akzentfarbe (Hex), z. B. aus dem Cover. Färbt den Schimmer am unteren Rand.</summary>
+    /// <summary>Akzentfarbe (Hex), z. B. aus dem Cover. Färbt den Pegel-Schimmer am unteren Rand (nur mit <see cref="Glow"/>).</summary>
     public string? Accent { get; init; }
 
     /// <summary>
-    /// Pegel 0–1, mit dem der Schimmer pulsiert, z. B. die Stimme im Gespräch. <c>null</c> lässt ihn ruhig leuchten.
+    /// Pegel 0–1, mit dem der Schimmer pulsiert, z. B. die Stimme im Gespräch. Ohne Pegel bleibt die Unterkante dunkel.
     /// </summary>
     public double? Glow { get; init; }
 
