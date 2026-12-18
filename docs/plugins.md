@@ -107,8 +107,8 @@ Activity:
 
 - `priority`: `ongoing` (compact, left and right slot), `transient` (HUD, at most 10 s) or `critical` (pops open, needs `alerts`). `idle` is reserved for the clock.
 - `rank`: 0–9. Built-in modules such as playing music rank higher, and the second activity becomes a bead next to the notch.
-- `accent`: tints the glow along the bottom edge of the notch.
-- `glow`: optional level 0–1 that makes the glow pulse, taller and brighter the louder it is (for example a voice in a call). Send updates about 15 times per second; leave it out for a steady glow. Ignored when the user turned off animations.
+- `accent`: tints the level glow along the bottom edge of the notch.
+- `glow`: optional level 0–1 that makes the glow pulse, taller and brighter the louder it is (for example a voice in a call). Send updates about 15 times per second; without it the bottom edge stays dark. Ignored when the user turned off animations.
 - `background`: true keeps the activity out of the compact notch but still reachable in the Now tab.
 - `overlay`: true keeps `content` visible as a small pill when the notch hides, e.g. over a fullscreen game (needs `overlay`, Brim 2.4.0; ask for it in `optionalPermissions` (Brim 2.6.0) so older Brim versions still run the plugin). Without the permission the field is ignored. Combine it with `background: true` so the activity doesn't take over the compact notch.
 

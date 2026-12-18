@@ -209,7 +209,7 @@ public sealed class MediaModule : IBrimModule
         var progress = _duration > TimeSpan.Zero ? position / _duration : 0;
         var subtitle = string.Join(" · ", new[] { _artist, _source }.Where(s => !string.IsNullOrWhiteSpace(s)));
         var background = !_isPlaying && context.Time.GetUtcNow() - _pausedSince > PausedToBackground;
-        (string, string) placeholder = (accent, "#6C5CFF");
+        (string, string) placeholder = (BrimColors.Track, BrimColors.Track);
 
         context.Post(new Activity
         {
@@ -251,7 +251,7 @@ public sealed class MediaModule : IBrimModule
             return TileCard.Empty(Glyphs.MusicNote, "Gerade keine Musik");
         }
         var accent = WidgetAccent();
-        (string, string) placeholder = (accent, "#6C5CFF");
+        (string, string) placeholder = (BrimColors.Track, BrimColors.Track);
         var large = size == TileSize.Large;
         var play = new ButtonWidget("toggle")
         {

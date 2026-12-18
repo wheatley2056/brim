@@ -36,10 +36,10 @@ Brim puts a living notch at the top of your screen — the way the Dynamic Islan
 
 ## Features
 
-### 🎵 Now playing
-Cover, title, progress and controls for anything that talks to Windows media controls — Spotify, browsers, Media Player, games. The notch borrows its glow from the cover. Seek by dragging, switch the audio output, or change the volume of every app right inside the notch.
+### Now playing
+Cover, title, progress and controls for anything that talks to Windows media controls — Spotify, browsers, Media Player, games. Seek by dragging, switch the audio output, or change the volume of every app right inside the notch.
 
-### ✨ One body, many shapes
+### One body, many shapes
 Every state — idle clock, music, volume, timer, alerts — is the same shape morphing with real spring physics (SwiftUI-style response and damping), rendered by the compositor at your monitor's refresh rate: 60, 144 or 240 Hz. Hover and it swells; linger and it opens from that motion. The clock glides into the header instead of jumping.
 
 <p align="center">
@@ -47,41 +47,41 @@ Every state — idle clock, music, volume, timer, alerts — is the same shape m
   <sub>Idle · now playing · two activities — the second one splits off as a bead.</sub>
 </p>
 
-### 📁 Shelf
+### Shelf
 Drag files or folders onto the notch and they stay there until you remove them — even after a restart. Drag them out into Explorer, mail, Discord or a browser upload. Files from temporary places (downloads, attachments) are copied so they don't vanish; missing ones are marked, not hidden.
 
 <p align="center">
   <img src="docs/assets/shelf.png" alt="Shelf tab with five files and folders, plus receive, share and clear buttons" width="760">
 </p>
 
-### 📡 Share — nearby and anywhere
+### Share — nearby and anywhere
 - **Nearby:** other Brims on your network appear automatically (DNS-SD). Files go directly, encrypted with mutual TLS and verified certificate fingerprints. Nothing is received without your OK.
 - **Anywhere, by code:** send to anyone with a short code like `7-guitarist-revenge`. Brim speaks the open [Magic Wormhole](https://magic-wormhole.readthedocs.io) protocol, so the other side can be Brim — or `wormhole receive`, Warp, Winden and friends. End-to-end encrypted (SPAKE2), works behind NAT via relay and through HTTP or SOCKS5 proxies.
 - **Windows share** is still one click away for mail, Teams and other apps.
 
-### 📊 System at a glance
+### System at a glance
 The System tab shows CPU, RAM, GPU and network with one-minute history, plus the three busiest processes — read from the same performance counters as Task Manager, so the numbers match. It only measures while the tab is open. On laptops, Brim shows battery level and time left, a charging HUD when you plug in, and warns once when the battery runs low. Brightness changes get their own HUD, and a green or orange dot tells you when an app is using your camera or microphone.
 
-### 🫥 Gets out of the way
+### Gets out of the way
 When a window sits under the notch — maximized, fullscreen, or just pushed up — Brim melts into the edge. Dragging a window toward the top for Snap Layouts hides it too. While you share your screen in Teams, Zoom, Meet or Webex it stays out of the picture. Per-app rules (always show for OBS, always hide for Premiere), a desktop-only mode, hiding when idle and a hide delay are in the settings. Rest your mouse at the top edge or press Win+Alt+N and it drops back down.
 
-### 🔄 Updates you won't notice
+### Updates you won't notice
 Brim checks GitHub releases every 15 minutes and downloads only what changed. As soon as an update is ready, the notch and a Windows notification tell you, and one click installs it. Otherwise Brim restarts on its own once you're away for a few minutes. Afterwards the notch tells you what's new.
 
 <p align="center">
   <img src="docs/assets/update.png" alt="Changelog in the notch after an update, with a Got it button" width="760">
 </p>
 
-### 🎮 Games
+### Games
 Brim measures FPS the way PresentMon does, from Windows' own DXGI and Direct3D 9 events, for the game in front of you: frame rate, 1 % low, a frametime graph and optionally the ping to your game server. While you play, the notch steps aside. If you like, a small translucent pill with "FPS · ms" stays at the top, or Win+Alt+F shows it for five seconds. Turn it on under Settings → Games. The first time, Brim asks once for admin rights to add you to the "Performance Log Users" group. After that, measuring runs without admin rights.
 
-### 🗓️ Timer, calendar, notifications
+### Timer, calendar, notifications
 A timer or stopwatch is one click away in the Now tab, even next to the player. It runs in the compact notch with a ring, and when time is up the notch opens. After a one-time setup, the next meeting from the Windows calendar shows under the clock and appears 15 minutes ahead with a countdown and Join. New Windows notifications show up briefly as a preview.
 
-### 🧩 Plugins
+### Plugins
 Add your own content to the notch: a compact status, a HUD, or cards in the Plugins tab. Plugins run as separate processes in any language and describe their UI as data, so they can't break the notch or freeze it. A plugin that crashes is restarted and switched off after the third crash. New plugins start switched off, and the Plugins tab shows what each one may do. See [`docs/plugins.md`](docs/plugins.md) and the [samples](samples).
 
-### ♿ Built for everyone
+### Built for everyone
 UI Automation names for everything, screen reader announcements for HUDs, keyboard access with <kbd>Win</kbd>+<kbd>Alt</kbd>+<kbd>N</kbd>, and a gentle fade instead of motion when Windows animations are turned off.
 
 ## Install
